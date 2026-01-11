@@ -1,0 +1,21 @@
+        #popup{
+            z-index: 10001;
+        }
+        #popup_overlay{
+            z-index: 10000;
+        }
+        #floorplan_cube>*{
+            user-select:none;
+        }
+        #floorplan1{
+            & span.material-symbols-outlined, span.material-icons {
+                font-size: 1.5vh;
+                vertical-align: middle !important;
+            }
+            & .layer_cubes{
+                display:grid;
+            }
+            & .layer_cubes>[layer]:not([layer='swf_base_image']){
+                margin-bottom:1vmin;
+            }
+        }
